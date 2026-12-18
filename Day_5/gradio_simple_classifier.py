@@ -1,9 +1,10 @@
 import gradio as gr
 from transformers import pipeline
 
+classifier = pipeline("sentiment-analysis", model="bert-base-uncased")
+
 # 1. Basic Text Classification Demo
 def classify_sentiment(text):
-    classifier = pipeline("sentiment-analysis", model="bert-base-uncased")
     result = classifier(text)[0]
     label, score = result['label'], result['score']
 

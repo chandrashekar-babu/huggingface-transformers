@@ -55,7 +55,7 @@ def get_current_weather(city: str, units: str = "metric") -> str:
 #model = InferenceClientModel()
 model = TransformersModel(
     model_id="HuggingFaceTB/SmolLM3-3B",
-    temperature=0.2,          # less wandering
+    temperature=0.7,          
     max_new_tokens=1500,      # headroom in case some reasoning remains
     device_map="auto",        # use the GPU/MPS if there is one
 )
