@@ -1,0 +1,24 @@
+Evaluation scores:
+  precision = (true-positives / (true-positives + false-positives))
+  # Out of all predicted positives, how many were right?
+  # Penalized False Positives (false alarms)
+
+  recall = true-positives / (true-positives + false-negatives)
+  # Out of all actual positives, how many did we catch?
+  # Penalizes False Negatives (missed cases)
+
+  f1 = 2 * ((precision * recall) / (precision + recall)) 
+
+  ROUGE - Recall Oriented Understudy for Gisting Evaluation
+  BLEU - Bi-Lingual Evaluation Understudy
+
+
+Common ROUGE Variants
+
+• ROUGE-1: Measures overlap of individual words (unigrams). Good for checking if the right keywords and concepts appear.
+• ROUGE-2: Measures overlap of consecutive word pairs (bigrams). Captures local phrasing and word order better than ROUGE-1.
+• ROUGE-L: Measures the Longest Common Subsequence (LCS). Matches words that appear in the same relative order even if other words sit between them, reflecting sentence-level structure. (ROUGE-Lsum computes this across an entire multi-sentence summary rather than averaging sentence by sentence.)
+• ROUGE-S: Measures skip-bigrams (any pair of words in sentence order, allowing gaps), though it is less commonly reported than ROUGE-1, ROUGE-2, and ROUGE-L.
+
+Perplexity (PPL)
+An intrinsic evaluation metric for language models that measures how "surprised" or uncertain a model is when predicting a sequence of text—a lower score means better prediction.
